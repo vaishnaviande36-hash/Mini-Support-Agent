@@ -276,7 +276,8 @@ Which payment methods are accepted?
 
 How do I contact customer support?
 
-Can I cancel my order?
+Can I cancel my order? 
 
-NOTE: I Took the help of chatgpt for correction of error while importing langchain!
+# ScreenShots of assignment
+<img width="805" height="461" alt="image" src="https://github.com/user-attachments/assets/cb17b264-f6a3-4865-9dec-a898bbbb9759" />
 
